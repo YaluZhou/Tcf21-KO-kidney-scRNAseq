@@ -4,7 +4,7 @@ This repository contains the R analysis code accompanying the manuscript:
 
 > **Transcription factor 21 deletion from podocyte precursors as a model for congenital nephrotic syndrome**
 > Vidhi Dalal, Yalu Zhou, Dilip K. Deb, Benjamin R. Thomson, Jonathan Nelson, Grace Ledogar, Sol Misener, Hiroshi Maekawa, Anthony Chang, Eunah Chung, Joo-Seop Park, Susan E. Quaggin
-> American Journal of Physiology-Renal Physiology, 2026 — DOI: [to be added upon publication]
+> American Journal of Physiology-Renal Physiology, 2026 — DOI: https://doi.org/10.5281/zenodo.19581609
 
 ---
 
